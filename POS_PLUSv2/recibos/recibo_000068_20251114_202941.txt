@@ -1,0 +1,29 @@
+
+    Sistema de Vendas Professional Plus
+    Rua Comercial, 123 - Centro
+    (11) 9999-9999
+    
+    ==========================================
+                      RECIBO                  
+    ==========================================
+    
+    Data: 14/11/2025 20:29
+    Nº Venda: #000068
+    PDV: 1 - Loja Centro
+    Operador: Operador Pedro Oliveira
+    Cliente: Não informado
+    
+    
+    ITENS:                                    
+    Amaciante 2L               1 x  15.90 =   15.90
+Alface Americana un        1 x   3.90 =    3.90
+Achocolatado 400g          1 x   9.90 =    9.90
+------------------------------------------
+SUBTOTAL: R$    29.70
+TOTAL: R$      29.70
+------------------------------------------
+FORMA PAGAMENTO:
+DINHEIRO: R$    30.00
+TROCO: R$       0.30
+==========================================
+        Obrigado pela preferência!        
